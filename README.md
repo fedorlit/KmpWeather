@@ -12,7 +12,11 @@ App del tiempo (Android + iOS) con **UI 100 % compartida**. Datos de [Open-Meteo
 
 Vídeo de la app en funcionamiento: carga inicial, pronóstico, búsqueda de ciudad, actualización y modo sin conexión.
 
+<div align="center">
+
 https://github.com/user-attachments/assets/926f02d0-9b50-4d14-8514-257dd7fa1955
+
+</div>
 
 Si no se reproduce, puedes [descargar el MP4](https://github.com/fedorlit/KmpWeather/raw/main/docs/demo.mp4).
 
