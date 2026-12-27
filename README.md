@@ -5,12 +5,16 @@ App del tiempo (Android + iOS) con **UI 100 % compartida**. Datos de [Open-Meteo
 ## Demo
 
 <p align="center">
-  <img src="docs/alicante.png" width="240" alt="El tiempo en Alicante, nublado">
-  <img src="docs/tokio.png" width="240" alt="El tiempo en Tokio, noche despejada">
-  <img src="docs/sin-conexion.png" width="240" alt="Modo sin conexión con los últimos datos guardados">
+  <img src="docs/alicante.png" width="30%" alt="El tiempo en Alicante, nublado">
+  <img src="docs/tokio.png" width="30%" alt="El tiempo en Tokio, noche despejada">
+  <img src="docs/sin-conexion.png" width="30%" alt="Modo sin conexión con los últimos datos guardados">
 </p>
 
-▶️ **[Ver el vídeo de la app en funcionamiento](docs/demo.mp4)**: carga inicial, pronóstico, búsqueda de ciudad, actualización y modo sin conexión.
+Vídeo de la app en funcionamiento: carga inicial, pronóstico, búsqueda de ciudad, actualización y modo sin conexión.
+
+https://github.com/user-attachments/assets/926f02d0-9b50-4d14-8514-257dd7fa1955
+
+Si no se reproduce, puedes [descargar el MP4](https://github.com/fedorlit/KmpWeather/raw/main/docs/demo.mp4).
 
 ## Cómo ejecutarla
 1. Clona el repositorio y ábrelo en Android Studio (Ladybug o superior) → *Open* → carpeta `KmpWeather`. Espera al *Gradle sync*.
